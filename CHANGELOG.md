@@ -2,15 +2,6 @@
 
 ## [Unreleased]
 
-### Changed
-
-- **Internal** The Slack notice for each published version (release and beta) now comes from the organization reusable workflow, so the repo no longer keeps its own notification scripts and webhook secret [ATR-3165](https://janiscommerce.atlassian.net/browse/ATR-3165)
-- **Internal** Dev dependencies for React and React Native now match ui-native (React 19.1.0, React Native 0.80.3), so `npm install` and the CI no longer need `--legacy-peer-deps` [ATR-3165](https://janiscommerce.atlassian.net/browse/ATR-3165)
-
-### Removed
-
-- **Internal** The script and dependencies that generated the README were removed; the README is now maintained by hand [ATR-3165](https://janiscommerce.atlassian.net/browse/ATR-3165)
-
 ## [1.4.0] - 2026-04-09
 
 ### Added
